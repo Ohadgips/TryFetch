@@ -1,7 +1,6 @@
 # Try And Fatch
 
-**presented by**
-פ# AI-Powered Virtual Try-On Fashion Platform
+### Presented by: Tamir Eliasy, Ohad Gips, Yuval Shwartz, Johnny Kahlon 
 ## Project Description
 This project is an advanced e-commerce web platform that aggregates fashion items and clothing from major, well-known global brands. 
 Beyond the standard browsing and shopping experience, the core innovation of this platform is its **AI-based Virtual Try-On feature**. This system allows users to upload a personal photo or select a model, using artificial intelligence to realistically visualize how the clothing will look on them in real-time. This interactive experience enhances user engagement and helps reduce product return rates.

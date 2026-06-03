@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.example'
+version = '1.0-SNAPSHOT'
+
+// הגדרת תמיכה מלאה ב-Java 25 (LTS)
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // 1. Cucumber ל-Java (הגרסה העדכנית ביותר)
+    testImplementation 'io.cucumber:cucumber-java:7.21.0'
+    testImplementation 'io.cucumber:cucumber-junit-platform-engine:7.21.0'
+    testImplementation 'org.junit.platform:junit-platform-suite:1.11.4'
+
+    // 2. Mockito העדכני ליצירת Mockups לתשתיות ומערכות חיצוניות
+    testImplementation 'org.mockito:mockito-core:5.14.2'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.14.2'
+
+    // תמיכה ב-Assertions של JUnit 5
+    testImplementation 'org.junit.jupiter:junit-jupiter-api:5.11.4'
+    testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.11.4'
+}
+
+test {
+    useJUnitPlatform()
+    systemProperty 'net.bytebuddy.experimental', 'true'
+}
